@@ -20,5 +20,5 @@ resource "google_compute_subnetwork" "subnet" {
     ip_cidr_range = var.services_cidr
   }
 
-  private_ip_google_access =  true  
+  private_ip_google_access = true
 }
